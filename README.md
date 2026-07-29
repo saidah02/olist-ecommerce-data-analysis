@@ -80,6 +80,17 @@ Based on the analysis, the following recommendations are proposed:
 - Continue tracking key business indicators such as revenue, order volume, and delivery performance to support data-driven decision-making.
 ---
 
+## Skills Demonstrated
+
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Intelligence
+- Dashboard Design
+- Business Insights
+- Git Version Control
+---
+
 ## Project Visualizations
 
 ### Monthly Revenue Trend
